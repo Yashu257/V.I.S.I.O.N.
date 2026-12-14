@@ -1,0 +1,59 @@
+{
+  "profiles": {
+    "vision": {
+      "assistantId": "vision",
+      "voiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enUS_DavidM",
+      "displayName": "Microsoft David",
+      "language": "en-US",
+      "gender": "male",
+      "speakingRate": 0.94,
+      "pitch": "-6%",
+      "personalityDelivery": "Deep, calm, authoritative, measured pacing",
+      "fallbackVoiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enUS_DavidM"
+    },
+    "jarvis": {
+      "assistantId": "jarvis",
+      "voiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enUS_MarkM",
+      "displayName": "Microsoft Mark",
+      "language": "en-US",
+      "gender": "male",
+      "speakingRate": 0.96,
+      "pitch": "-2%",
+      "personalityDelivery": "Refined, composed, intelligent, precise",
+      "fallbackVoiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enUS_DavidM"
+    },
+    "friday": {
+      "assistantId": "friday",
+      "voiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enUS_ZiraM",
+      "displayName": "Microsoft Zira",
+      "language": "en-US",
+      "gender": "female",
+      "speakingRate": 1.08,
+      "pitch": "+10%",
+      "personalityDelivery": "Warm, bright, energetic, friendly conversational delivery",
+      "fallbackVoiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enUS_ZiraM"
+    },
+    "edith": {
+      "assistantId": "edith",
+      "voiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enIN_HeeraM",
+      "displayName": "Microsoft Heera",
+      "language": "en-IN",
+      "gender": "female",
+      "speakingRate": 0.9,
+      "pitch": "-10%",
+      "personalityDelivery": "Mature, sophisticated, composed, assertive articulation",
+      "fallbackVoiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enUS_ZiraM"
+    },
+    "wall-e": {
+      "assistantId": "wall-e",
+      "voiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enIN_RaviM",
+      "displayName": "Microsoft Ravi",
+      "language": "en-IN",
+      "gender": "male",
+      "speakingRate": 0.96,
+      "pitch": "+6%",
+      "personalityDelivery": "Gentle, curious, expressive, friendly",
+      "fallbackVoiceId": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Speech_OneCore\\Voices\\Tokens\\MSTTS_V110_enUS_DavidM"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+appId: com.vision.assistant
+productName: VISION
+copyright: Copyright © 2026 VISION
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist-electron/**/*
+  - dist-renderer/**/*
+  - package.json
+extraResources:
+  - from: ../../services/api/dist
+    to: services/api/dist
+  - from: ../../services/voice
+    to: services/voice
+    filter:
+      - "**/*"
+      - "!.venv/**"
+      - "!__pycache__/**"
+win:
+  target:
+    - nsis
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: VISION

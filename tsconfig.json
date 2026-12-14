@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared-types" },
+    { "path": "packages/llm-adapters" },
+    { "path": "packages/voice-adapters" },
+    { "path": "packages/assistant-profiles" },
+    { "path": "packages/database" },
+    { "path": "packages/conversation" },
+    { "path": "packages/orchestration" },
+    { "path": "services/api" }
+  ]
+}

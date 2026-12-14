@@ -1,0 +1,67 @@
+{
+  "entries": [
+    {
+      "id": "vision",
+      "displayName": "V.I.S.I.O.N.",
+      "phoneticGuide": "VIZH-un",
+      "spokenText": "Vision",
+      "ipa": "ˈvɪʒən",
+      "patterns": [
+        "\\bV\\.I\\.S\\.I\\.O\\.N\\.(?=\\W|$)",
+        "\\bV\\.I\\.S\\.I\\.O\\.N\\b",
+        "\\bVISION\\b"
+      ]
+    },
+    {
+      "id": "jarvis",
+      "displayName": "J.A.R.V.I.S.",
+      "phoneticGuide": "JAR-vis",
+      "spokenText": "Jarvis",
+      "ipa": "ˈdʒɑːrvɪs",
+      "patterns": [
+        "\\bJ\\.A\\.R\\.V\\.I\\.S\\.(?=\\W|$)",
+        "\\bJ\\.A\\.R\\.V\\.I\\.S\\b",
+        "\\bJARVIS\\b",
+        "\\bJarvis\\b"
+      ]
+    },
+    {
+      "id": "friday",
+      "displayName": "F.R.I.D.A.Y.",
+      "phoneticGuide": "FRY-day",
+      "spokenText": "Friday",
+      "ipa": "ˈfraɪdeɪ",
+      "patterns": [
+        "\\bF\\.R\\.I\\.D\\.A\\.Y\\.(?=\\W|$)",
+        "\\bF\\.R\\.I\\.D\\.A\\.Y\\b",
+        "\\bFRIDAY\\b"
+      ]
+    },
+    {
+      "id": "edith",
+      "displayName": "E.D.I.T.H.",
+      "phoneticGuide": "EE-dith",
+      "spokenText": "Edith",
+      "ipa": "ˈiːdɪθ",
+      "patterns": [
+        "\\bE\\.D\\.I\\.T\\.H\\.(?=\\W|$)",
+        "\\bE\\.D\\.I\\.T\\.H\\b",
+        "\\bEDITH\\b",
+        "\\bEdith\\b"
+      ]
+    },
+    {
+      "id": "wall-e",
+      "displayName": "W.A.L.L-E.",
+      "phoneticGuide": "WALL-ee",
+      "spokenText": "Wall-ee",
+      "ipa": "",
+      "patterns": [
+        "\\bW\\.A\\.L\\.L-?E\\.(?=\\W|$)",
+        "\\bW\\.A\\.L\\.L-?E\\b",
+        "\\bWALL-?E\\b",
+        "\\bWall-?E\\b"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@keyframes orbBreathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.94;
+  }
+  50% {
+    transform: scale(1.035);
+    opacity: 1;
+  }
+}
+
+@keyframes orbSpin {
+  0% {
+    transform: rotate(0deg) scale(1.02);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.05);
+  }
+  100% {
+    transform: rotate(360deg) scale(1.02);
+  }
+}
+
+@keyframes ringExpand {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.38);
+    opacity: 0;
+  }
+}
+
+.animate-orb-idle {
+  animation: orbBreathe 4.2s ease-in-out infinite;
+}
+
+.animate-orb-thinking {
+  animation: orbSpin 3.2s linear infinite;
+}
+
+.animate-ring-expand {
+  animation: ringExpand 1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
