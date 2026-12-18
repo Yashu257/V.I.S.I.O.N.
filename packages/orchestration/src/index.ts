@@ -194,7 +194,7 @@ export class VisionOrchestrator {
     const specialistIds = plan.specialists.map((s) => s.id);
     options.onDelegation?.(specialistIds);
 
-    const perSpecialistTimeout = Math.min(35000, Math.floor(timeoutMs * 0.7));
+    const perSpecialistTimeout = Math.floor(timeoutMs * 0.7);
     const delegations = await Promise.all(
       plan.specialists.map((spec) =>
         this.runSpecialist(

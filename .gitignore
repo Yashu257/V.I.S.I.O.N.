@@ -21,3 +21,10 @@ apps/android/app/build/
 apps/android/local.properties
 .idea/
 .DS_Store
+
+# VISION brains local files (never commit engines, checkpoints or memory)
+*.gguf
+*.pt
+services/brains/models/
+services/brains/memory/
+services/brains/knowledge.db

@@ -59,6 +59,7 @@ export function createVisionServer(
       remoteBaseUrl: config.remoteLlmBaseUrl,
       remoteApiKey: config.remoteLlmApiKey,
       remoteModel: config.remoteLlmModel,
+      brainsBaseUrl: config.brainsBaseUrl,
     });
 
   const conversations = new ConversationManager(db);
@@ -324,7 +325,7 @@ export function createVisionServer(
         message,
         source,
         maxSpecialists,
-        timeoutMs,
+        timeoutMs: timeoutMs ?? config.orchestrationTimeoutMs,
       });
 
       const assistantMessage = conversations.recordAssistantMessage(conversation.id, outcome.finalText, {
@@ -643,6 +644,7 @@ export function createVisionServer(
               conversationId: conversation.id,
               message: parsed.data.message,
               source: parsed.data.source,
+              timeoutMs: config.orchestrationTimeoutMs,
               signal: controller.signal,
               onRouting: (info) => {
                 send({
